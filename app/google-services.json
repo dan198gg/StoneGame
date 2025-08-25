@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219602786901",
+    "project_id": "stonegame-baf46",
+    "storage_bucket": "stonegame-baf46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219602786901:android:e5b93e157d2e61013512dc",
+        "android_client_info": {
+          "package_name": "com.example.stonegame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnj-pcfK1tVl6nMCOLqfqGkmWI5QcVq2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
